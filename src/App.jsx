@@ -1,5 +1,7 @@
 import Header from './components/Header';
 
+import CardList from './components/CardList';
+
 import productData from './data/full-products';
 
 function App() {
